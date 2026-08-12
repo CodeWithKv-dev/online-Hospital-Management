@@ -1,0 +1,158 @@
+*{
+   margin:0;
+   padding:0;
+   box-sizing: border-box; 
+   font-family: Arial,  sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: #f4f8fb;
+    color: #333;
+}
+/* Header */
+header {
+    background-color: #087f8c;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+}
+nav{
+    display: flex;
+    gap:25px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+/*Hero*/
+.hero{
+    min-height: 450px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient( rgba(0,120,130,0.75),rgba(0,120,130,0.75));
+    color: white;
+}
+.hero h1{
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+.hero p{
+    font-size:20px ;
+    margin-bottom: 25px;
+}
+button{
+    background-color: #087f8c;
+    color:none;
+    border: none;
+    padding: 12px 22px;
+    border-radius:5px ;
+    cursor: pointer;
+    font-size: 15px;
+}
+.hero button{
+    background-color: white;
+    color: #087f8c;
+}
+button:hover{
+    opacity: 0.85;
+}
+/*Sections*/
+section{
+    padding: 50px 7%;
+    text-align: center;
+}
+h2{
+    color: #087f8c;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+/*Services*/
+.service-container,.doctor-container{
+     display: flex;
+     justify-content: center;
+     gap:25px ;
+     flex-wrap: wrap;
+}
+.card, .doctor-card{
+    background-color: white;
+    padding: 25px;
+    width: 280px;
+    border-radius: 10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1) ;
+}
+.card h3,.doctor-card h3{
+    color:#087f8c;
+    margin-bottom: 12px;
+}
+.doctor-card p{
+    margin-bottom: 18px;
+}
+/*Appointment*/
+.appointment{
+    background-color: #e8f6f8;
+}
+form{
+    max-width: 500px;
+    margin: auto;
+}
+input, select{
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+form button{
+    width: 100%;
+    margin-top:10px ;
+}
+#message{
+    margin-top: 20px;
+    font-weight: bold;
+}
+/*Contact*/
+.contact {
+    background-color: white;
+}
+.contact p{
+    margin: 10px;
+}
+/*Footer*/
+footer{
+    background-color: #087f8c;
+    color:white;
+    text-align: center;
+    padding: 18px;
+}
+/*Mobile*/
+@media(max-width:700px){
+    header{
+        flex-direction: column;
+        gap: 12px;
+    }
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+    .hero h1{
+        font-size: 30px;
+    }
+}
